@@ -1,0 +1,6 @@
+../App/test/DisplayTest.cpp:68:6:void {anonymous}::gradientAndBenchmark()	7
+../App/test/../drivers/St7789.hpp:44:10:void St7789::fillScreen(uint16_t)	1
+../App/test/DisplayTest.cpp:41:6:void {anonymous}::solidColours()	2
+../App/test/DisplayTest.cpp:50:6:void {anonymous}::orientation()	2
+../App/test/DisplayTest.cpp:104:19:void {anonymous}::bouncingSquare()	6
+../App/test/DisplayTest.cpp:129:6:void runDisplayTest()	1

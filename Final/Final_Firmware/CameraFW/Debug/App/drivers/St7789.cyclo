@@ -1,0 +1,14 @@
+../App/drivers/St7789.cpp:172:6:void St7789::startNextChunk()	3
+../App/drivers/St7789.cpp:189:6:void St7789::onTxComplete(SPI_HandleTypeDef*)	4
+../App/drivers/St7789.cpp:200:6:void St7789::onTxError(SPI_HandleTypeDef*)	2
+../App/drivers/St7789.cpp:221:6:void St7789::sendData(const uint8_t*, size_t)	4
+../App/drivers/St7789.cpp:211:6:void St7789::command(uint8_t, const uint8_t*, size_t)	3
+../App/drivers/St7789.cpp:108:6:void St7789::setRotation(Rotation)	6
+../App/drivers/St7789.cpp:234:6:void St7789::setWindow(uint16_t, uint16_t, uint16_t, uint16_t)	1
+../App/drivers/St7789.cpp:142:6:void St7789::writePixels(uint16_t, uint16_t, uint16_t, uint16_t, const uint16_t*)	5
+../App/drivers/St7789.cpp:245:6:bool St7789::clip(uint16_t&, uint16_t&, uint16_t&, uint16_t&) const	7
+../App/drivers/St7789.cpp:126:6:void St7789::fillRect(uint16_t, uint16_t, uint16_t, uint16_t, uint16_t)	5
+../App/drivers/St7789.hpp:44:10:void St7789::fillScreen(uint16_t)	1
+../App/drivers/St7789.cpp:74:6:bool St7789::init(Rotation)	3
+../App/drivers/St7789.cpp:253:6:static bool St7789::dmaReachable(const void*)	1
+../App/drivers/St7789.cpp:155:6:bool St7789::blitAsync(uint16_t, uint16_t, uint16_t, uint16_t, const uint16_t*)	6
